@@ -1,0 +1,24 @@
+PDE3802 dataset quality audit
+
+Folder counts:
+prince_box: 100/100
+casio_box: 100/100
+stapler: 100/100
+mixed: 60/60
+background: 20/20
+TOTAL: 380/380
+
+Flagged images: 0
+No automatic flags: 380
+unreadable: 0
+wrong_resolution: 0
+exact_pixel_duplicate: 0
+low_sharpness: 0
+dark: 0
+bright: 0
+
+Sharpness threshold: 60
+Brightness flags: grayscale mean below 35 or above 225.
+Flags are review candidates, not automatic rejection criteria.
+Visual review still required: object focus, near duplicates, keypoint visibility, diversity, background contents and leakage across dataset splits.
+No input images modified or deleted.
