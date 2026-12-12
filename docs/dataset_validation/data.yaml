@@ -1,0 +1,19 @@
+path: /content/pde3802-group09-final
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names:
+- casio_box
+- prince_box
+- stapler
+kpt_shape:
+- 6
+- 3
+flip_idx:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
