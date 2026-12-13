@@ -5,7 +5,7 @@ camera:
   width: 640
   height: 480
   fps: 15
-  calib_file: /root/ros2_ws/src/pde3802_pose/config/calib.npz
+  calib_file: config/calib.npz
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
@@ -14,10 +14,10 @@ aruco:
     0: boss_box
     1: white_box
 keypoint_model:
-  enabled: false
-  path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
+  enabled: true
+  path: models/best_ncnn_model
   imgsz: 416
-  conf: 0.5
+  conf: 0.4
   kpt_conf: 0.5
   max_reproj_px: 8.0
   objects:

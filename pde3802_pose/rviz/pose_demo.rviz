@@ -1,0 +1,49 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 0.1
+    Plane Cell Count: 20
+    Reference Frame: camera_link
+  - Class: rviz_default_plugins/TF
+    Name: Object Transformations
+    Enabled: true
+    Frame Timeout: 2.0
+    Show Arrows: true
+    Show Axes: true
+    Show Names: true
+    Marker Scale: 0.3
+  - Class: rviz_default_plugins/Image
+    Name: Object Pose Camera
+    Enabled: true
+    Topic:
+      Value: /object_pose/image
+      Reliability Policy: Reliable
+      History Policy: Keep Last
+      Depth: 1
+  Enabled: true
+  Global Options:
+    Background Color: 35; 35; 35
+    Fixed Frame: camera_link
+    Frame Rate: 30
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.5
+      Pitch: 0.5
+      Yaw: 0.8
+      Focal Point:
+        X: 0.5
+        Y: 0
+        Z: 0
+      Target Frame: camera_link
+Window Geometry:
+  Width: 1280
+  Height: 800
