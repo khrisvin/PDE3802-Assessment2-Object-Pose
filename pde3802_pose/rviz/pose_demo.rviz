@@ -32,7 +32,7 @@ Visualization Manager:
   Global Options:
     Background Color: 35; 35; 35
     Fixed Frame: camera_link
-    Frame Rate: 30
+    Frame Rate: 10
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
