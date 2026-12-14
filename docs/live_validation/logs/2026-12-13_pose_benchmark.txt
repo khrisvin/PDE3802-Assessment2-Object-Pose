@@ -1,0 +1,103 @@
+[object_pose_node-2] [INFO] [1797183111.559185027] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183112.633314584] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.769) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183114.624094669] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183115.713772638] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183116.745293782] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183118.767555407] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183120.249874068] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183122.373001706] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183123.395092412] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183124.451530407] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183125.488395964] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183127.517789824] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183128.560359769] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183129.668578526] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.768) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183131.005068097] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183132.230457693] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.768) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183133.412160505] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183134.511044656] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.768) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183136.354001961] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183137.413064746] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183138.552488529] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183139.696053392] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183140.870017443] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.769) m  reproj=0.4px
+[object_pose_node-2] [INFO] [1797183143.129792766] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183145.185579785] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183146.279265614] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183147.293251786] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183149.328100075] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183150.359632626] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183152.319697011] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.769) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183154.723184645] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183155.773743366] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183156.894839227] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183157.938792927] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183159.048388551] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.767) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183160.990075959] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.768) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183163.001744849] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183165.080610861] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183166.649500973] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.770) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183167.741875786] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183169.625973583] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.767) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183170.694206626] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.768) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183172.475544959] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.767) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183173.508402470] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.769) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183175.513454599] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183177.864332354] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183180.122436204] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.765) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183182.133059927] [object_pose_node]: boss_box: t=(+0.024, +0.118, +0.769) m  reproj=0.2px
+[object_pose_node-2] [INFO] [1797183183.228269323] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183184.399706230] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183185.611889338] [object_pose_node]: boss_box: t=(+0.024, +0.117, +0.765) m  reproj=0.3px
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1797183186.031702807] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 442]
+[INFO] [object_pose_node-2]: process has finished cleanly [pid 443]
+root@pde3802-pi09:~/ros2_ws# export ROS_DOMAIN_ID=9
+ros2 launch pde3802_pose pose_demo.launch.py rviz:=false
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-13-17-36-32-506078-pde3802-pi09-772
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [775]
+[INFO] [object_pose_node-2]: process started with pid [776]
+[static_transform_publisher-1] [INFO] [1797183392.742329126] [static_transform_publisher_sVCkzWREW78uxdtk]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-1] from 'camera_link' to 'camera_optical_frame'
+[object_pose_node-2] [INFO] [1797183393.682867743] [object_pose_node]: Loaded config /root/ros2_ws/install/pde3802_pose/share/pde3802_pose/config/objects.yaml
+[object_pose_node-2] [INFO] [1797183394.227190097] [object_pose_node]: Camera open at 640x480
+[object_pose_node-2] [INFO] [1797183398.569021506] [object_pose_node]: Keypoint model loaded: models/best_ncnn_model
+[object_pose_node-2] Loading /root/ros2_ws/install/pde3802_pose/share/pde3802_pose/models/best_ncnn_model for NCNN inference...
+[object_pose_node-2] [INFO] [1797183404.998232490] [object_pose_node]: boss_box: t=(+0.022, +0.118, +0.769) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183406.212988038] [object_pose_node]: boss_box: t=(+0.022, +0.118, +0.768) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183407.474612613] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183408.537657314] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183409.722238523] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.763) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183410.878976892] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.764) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183412.038623713] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.762) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183413.197491047] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.764) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183414.358594641] [object_pose_node]: boss_box: t=(+0.022, +0.118, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183415.548409208] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183416.726042735] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183417.905529046] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183418.919663956] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183420.295384828] [object_pose_node]: boss_box: t=(+0.022, +0.118, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183421.481656546] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183422.676871691] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.762) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183423.845318720] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.762) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183425.025722701] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183426.209820121] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.763) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183427.386256075] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.762) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183428.581147577] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.763) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183429.788526190] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183430.788873419] [object_pose_node]: boss_box: t=(+0.022, +0.118, +0.766) m  reproj=0.3px
+[object_pose_node-2] [INFO] [1797183431.999147133] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.762) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183433.174962282] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183434.359170182] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183435.541597759] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183436.727780923] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+[object_pose_node-2] [INFO] [1797183437.907205290] [object_pose_node]: boss_box: t=(+0.022, +0.117, +0.761) m  reproj=0.1px
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1797183438.909467321] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 775]
+[INFO] [object_pose_node-2]: process has finished cleanly [pid 776]
+root@pde3802-pi09:~/ros2_ws#
