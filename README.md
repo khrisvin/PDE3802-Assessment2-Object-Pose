@@ -2,7 +2,7 @@
 
 Group 09 | Middlesex University Mauritius
 
-Team: Khrisvin Nepaulsing and Vanshika
+Team: Khrisvin Nepaulsing and Vanshika Gunnassya
 
 ## Overview
 
@@ -175,10 +175,12 @@ See [final validation](docs/live_validation/final_validation.md), [performance m
 | `tools/` | Calibration, detection and diagnostic scripts |
 | [ArUco experiments](docs/aruco_testing.md) | Marker tests |
 | [Dataset annotation](docs/dataset_annotation.md) | Annotation methodology |
+| [Dataset acquisition](docs/dataset_capture.md) | Casio and Prince dataset acquisition and annotation |
 | [Dataset validation](docs/dataset_validation.md) | Correction and grouped splitting |
 | [Model training](docs/model_training/training_report.md) | Training and held-out evaluation |
 | [Pose experiments](docs/pose_experiments/experiment_report.md) | Geometric pose evaluation |
 | [Live validation](docs/live_validation/final_validation.md) | Final deployment evidence |
+| [Deployment verification](docs/live_validation/deployment_verification.md) | Raspberry Pi, Docker, camera and startup verification |
 
 Earlier reports describe the system at their respective development stages; the final validation record supersedes earlier statements about pending ROS integration and live testing.
 
@@ -189,6 +191,7 @@ Earlier reports describe the system at their respective development stages; the 
 | Camera fails to open | Check camera connection, `v4l2-ctl --list-devices`, device index and other camera processes. |
 | Incorrect resolution | Verify 640 × 480 and matching calibration. |
 | ROS package not found | Build the package and source the workspace. |
+| Python cannot import rclpy | Source /opt/ros/jazzy/setup.bash and /root/ros2_ws/install/setup.bash before running Python. |
 | ROS nodes cannot discover one another | Verify domain ID 9 and use the same container/network environment. |
 | RViz cannot connect to display | Verify active Pi desktop, DISPLAY and refreshed Xauthority file; do not disable access control globally. |
 | Marker not detected | Verify dictionary, ID, printed size, lighting and visible corners. |
@@ -227,7 +230,7 @@ The following allocations are based on the team's confirmed account of work comp
 | Live testing and optimisation | Both |
 | Experimental documentation | Both |
 
-At the time of the contribution audit, all 19 recorded commits were attributed to Khrisvin under three author-name variants. The responsibility table records team-confirmed work, not a claim of individual Git authorship.
+The contribution audit on 14 December 2026 recorded 21 commits: 20 attributed to Khrisvin and one attributed to Vanshika. The responsibility table records team-confirmed work separately from Git author metadata.
 
 ## Acknowledgements
 
