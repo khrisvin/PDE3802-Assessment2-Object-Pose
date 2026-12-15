@@ -1,6 +1,6 @@
-﻿# Dataset Acquisition and Annotation
+# Dataset Acquisition and Annotation
 
-Contributor: Vanshika Gunnassya
+Contributor: Vanshika Gunnasya
 Group: 09
 Module: PDE3802 - Artificial Intelligence in Robotics
 

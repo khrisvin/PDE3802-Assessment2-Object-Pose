@@ -2,7 +2,12 @@
 
 Group 09 | Middlesex University Mauritius
 
-Team: Khrisvin Nepaulsing and Vanshika Gunnassya
+Team: Khrisvin Nepaulsing and Vanshika Gunnasya
+
+## Final presentation and demonstration
+
+- [Group 09 Final Presentation (PowerPoint)](docs/presentation/Group09_Presentation.pptx)
+- [Group 09 Demonstration Video (YouTube)](https://youtu.be/MG5__MB1tfI)
 
 ## Overview
 
