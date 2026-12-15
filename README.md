@@ -235,8 +235,27 @@ The following allocations are based on the team's confirmed account of work comp
 | Live testing and optimisation | Both |
 | Experimental documentation | Both |
 
+
 The contribution audit on 14 December 2026 recorded 21 commits: 20 attributed to Khrisvin and one attributed to Vanshika. The responsibility table records team-confirmed work separately from Git author metadata.
+
+### Contribution declaration
+
+| Team member | Completion of assigned responsibilities |
+|---|---:|
+| Khrisvin Nepaulsing (M01003462) | 100% |
+| Vanshika Gunnasya (M00991475) | 100% |
 
 ## Acknowledgements
 
-The project builds on the PDE3802 laboratory starter materials and uses ROS 2, OpenCV, Ultralytics YOLO, NCNN, Roboflow and Google Colab. The team should verify any required attribution, applicable software and model licences, and university AI-use disclosure before submission.
+## Generative AI declaration
+
+ChatGPT was used to assist with project planning,
+technical explanations, code generation and suggestions,
+debugging, troubleshooting, experimental analysis,
+documentation, presentation drafting and design,
+
+
+The team is responsible for reviewing, understanding,
+testing and validating the submitted work.
+
+
